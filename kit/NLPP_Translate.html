@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="nlpp-workbench-build" content="17" />
+  <meta name="nlpp-workbench-build" content="18" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NLPP Translate</title>
   <script>if (window.parent !== window) document.documentElement.classList.add("embedded");</script>
@@ -459,7 +459,7 @@
           Keep tokens like <code>▲高嶺＊＊▲</code>, <code>※</code>, and <code>▼</code> unchanged.
           Translate <code>●</code> as I, me, or my. Left in, the game shows 俺 or 僕.
           Every English line must fit the game: <strong>30 columns</strong> in the talk window,
-          <strong>28</strong> on a choice button. A letter, digit, space, or ASCII mark is 1 column;
+          <strong>26</strong> on a choice button. A letter, digit, space, or ASCII mark is 1 column;
           anything else (<code>？</code>, <code>…</code>, <code>！</code>) is 2; a name such as <code>▲高嶺＊＊▲</code> is 10.
           Press <kbd>Enter</kbd> to break a long line. Save is blocked while an edited line is too wide.
         </footer>
@@ -708,12 +708,13 @@
    * Line width, counted the way the game counts it. The talk window and the
    * choice buttons run text through FUN_005bf750 after names are filled in:
    * below U+0080 is one column, anything else two, and a line that passes the
-   * width is cut mid-word. Talk is 30 columns, choice buttons 28. Markers are
-   * filled in at run time, so they get a fixed budget. Same rules as the
+   * width is cut mid-word. Talk is 30 columns. Choice buttons break at 28, but
+   * the button runs off the screen edge, so only 26 show; they are held to 26.
+   * Markers are filled in at run time, so they get a fixed budget. Same rules as the
    * patcher's src/dialog_wrap.py.
    */
   const TALK_COLUMNS = 30;
-  const CHOICE_COLUMNS = 28;
+  const CHOICE_COLUMNS = 26;
   const NAME_COLUMNS = 10;
   const OTHER_MARKER_COLUMNS = 16;
   const MARKER_COLUMNS = {
@@ -1520,7 +1521,7 @@
         (widthHits.length >= 8 ? "\n…" : "") +
         "\n\nTalk lines fit " + TALK_COLUMNS + " columns and choice buttons " + CHOICE_COLUMNS +
         ". Letters, digits, spaces, and ASCII marks are 1 column; ？ … ！ and other wide marks are 2; " +
-        "a name like ▲高嶺＊＊▲ is 8. Press Enter to break the line, or shorten it, then Save again."
+        "a name like ▲高嶺＊＊▲ is 10. Press Enter to break the line, or shorten it, then Save again."
       );
       return;
     }

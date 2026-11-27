@@ -33,7 +33,7 @@ Post saved JSON in
 
 Keep game tokens unchanged: `▲高嶺＊＊▲` / `▲主人公＊▲`, `※`, `▼`. Translate `●` as I / me / my. Left in, the game shows 俺 or 僕.
 
-Every English script line must fit the game: 30 columns in the talk window, 28 on a choice button. Letters, digits, spaces, and ASCII marks count 1; `？`, `…`, `！` and other wide marks count 2; a name token like `▲高嶺＊＊▲` counts 8. Press Enter to break a long line. Save is blocked while an edited line is too wide.
+Every English script line must fit the game: 30 columns in the talk window, 26 on a choice button. Letters, digits, spaces, and ASCII marks count 1; `？`, `…`, `！` and other wide marks count 2; a name token like `▲高嶺＊＊▲` counts 10. Press Enter to break a long line. Save is blocked while an edited line is too wide.
 
 Reviewed scripts leave the work queue once they are integrated. **Armando Esteban Quito** translated Nene's first day at Dixie's (`a000`); that script is done. He also translated lines in `a002`, `a004`, and `a005`. **Dnnz.Cstr** translated Rinko's hair and outfit reactions in `k007`; some lines there still need a pass. **Lyud** translated Nene's date cancellation calls, hair and outfit reactions, date outings, and childhood talks (`a006`, `a007`, `a011`, `a012`); those four scripts are done. Each line card says whose English ships on it: the contributor, Gemini, or the 2016-17 community translation, and whether review edited it.
 
