@@ -48,6 +48,8 @@ SMS has a length limit (tool warns). Keep `▲…▲`, `※`, and `▼`. Transla
 
 **Dnnz.Cstr** translated Rinko's hair and outfit reactions in `k007`. Some lines there still need a pass.
 
+**Lyud** translated Nene's date cancellation calls, hair and outfit reactions, date outings, and childhood talks (`a006`, `a007`, `a011`, `a012`). Those four scripts are integrated and no longer need a pass.
+
 Each line card shows **English in patch:** the contributor whose wording ships on that line, or Gemini, or the community (NLPPATCH 2016-17) translation, with "improved in review" or "edited in review" when a maintainer changed it.
 
 ---
