@@ -14,6 +14,8 @@
 4. Post the downloaded JSON in Discord  
    **[#translated-work-to-review](https://discord.com/channels/1536915629787840572/1545180296343715891)**
 
+By posting translations, you agree they can be used, edited and published in [NewLovePlusPlusEngPatcher](https://github.com/czyrustuazon/NewLovePlusPlusEngPatcher) under its [MIT License](https://github.com/czyrustuazon/NewLovePlusPlusEngPatcher/blob/main/LICENSE). You keep the copyright in your own work and will be credited.
+
 ---
 
 ## What’s in each kit (complete as of a full export)
